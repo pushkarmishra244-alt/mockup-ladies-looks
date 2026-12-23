@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ladies Looks, Dak Bunglow Patna — Concept Mockup</title>
+<meta name="description" content="Concept homepage mockup for The Ladies Looks, a salon and spa near Dak Bunglow, Patna. Bridal makeup, hair and spa.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5c1a2e;--rose:#b83a5e;--blush:#fbeef1;--blush2:#f6d9e0;--gold:#c69a4a;--ink:#33141f;--muted:#8a5f6d;--line:#efd3db}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:#fffafb;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--wine);color:#f3d3dc;text-align:center;font-size:.8rem;font-weight:600;letter-spacing:.04em;padding:10px 16px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,250,251,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+.logo{display:flex;gap:12px;align-items:center;font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:700;color:var(--wine)}
+.logo small{display:block;font-family:'Jost';font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.mark{width:44px;height:44px;border-radius:50% 50% 50% 8px;background:linear-gradient(140deg,var(--rose),var(--wine));display:grid;place-items:center;color:#fff}
+.links{display:flex;gap:28px;font-weight:600;font-size:.95rem}.links a:hover{color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--rose);color:#fff;font-weight:600;padding:14px 30px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;font-size:.98rem;transition:.25s;box-shadow:0 14px 28px -14px rgba(184,58,94,.8)}
+.btn:hover{background:var(--wine);transform:translateY(-2px)}.btn.ghost{background:#fff;color:var(--wine);box-shadow:inset 0 0 0 1.5px var(--blush2)}
+.btn.wa{background:#1faa55;box-shadow:0 14px 28px -14px rgba(31,170,85,.8)}.btn.wa:hover{background:#178a44}.btn.small{padding:11px 22px;font-size:.88rem}
+.hero{position:relative;overflow:hidden;background:radial-gradient(700px 460px at 90% -10%,rgba(184,58,94,.16),transparent 60%),radial-gradient(560px 420px at -10% 110%,rgba(198,154,74,.16),transparent 60%),linear-gradient(180deg,var(--blush),#fffafb)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;padding:80px 0 76px}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--rose);font-weight:700;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:22px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.7rem,5.6vw,4.3rem);line-height:1.06;color:var(--wine)}
+h1 em{color:var(--rose)} .lead{font-size:1.13rem;color:var(--muted);max-width:34rem;margin:20px 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}.note{font-size:.86rem;color:var(--muted);margin-top:16px}
+.arch{position:relative;border-radius:999px 999px 26px 26px;padding:44px 38px;color:#fff;background:linear-gradient(165deg,#8e2747,var(--wine) 60%,#3d0f1e);box-shadow:0 34px 70px -30px rgba(92,26,46,.65);overflow:hidden}
+.arch::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.28);border-radius:999px 999px 20px 20px;pointer-events:none}
+.arch::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(246,217,224,.35),transparent 65%);top:-110px;right:-90px}
+.arch h3{font-family:'Playfair Display',serif;font-size:1.7rem;margin:14px 0 8px;position:relative;z-index:1}
+.arch p{color:#f0ccd6;position:relative;z-index:1}.arch ul{list-style:none;margin-top:20px;position:relative;z-index:1}
+.arch li{padding:11px 0;border-top:1px solid rgba(255,255,255,.18);display:flex;justify-content:space-between;font-weight:500}
+.arch li span{color:var(--gold);font-weight:700}
+section{padding:84px 0}.kicker{color:var(--rose);font-weight:700;letter-spacing:.26em;text-transform:uppercase;font-size:.72rem}
+h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,2.9rem);color:var(--wine);line-height:1.12;margin:10px 0 14px}
+.sub{color:var(--muted);max-width:38rem;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px 28px;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 26px 50px -26px rgba(92,26,46,.35);border-color:var(--blush2)}
+.icon{width:56px;height:56px;border-radius:18px;background:var(--blush);display:grid;place-items:center;color:var(--rose);margin-bottom:18px}
+.card h3{font-family:'Playfair Display',serif;font-size:1.32rem;color:var(--wine);margin-bottom:8px}.card p{color:var(--muted)}
+.alt{background:linear-gradient(180deg,#fff,var(--blush))}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.price{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px 30px;position:relative}
+.price.hot{background:linear-gradient(165deg,#8e2747,var(--wine));color:#fff;border:0;box-shadow:0 30px 60px -28px rgba(92,26,46,.7)}
+.tag{position:absolute;top:-13px;left:28px;background:var(--gold);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:5px 13px;border-radius:999px}
+.price h3{font-family:'Playfair Display',serif;font-size:1.3rem}.amt{font-size:2.1rem;font-weight:700;margin:12px 0 4px}.amt small{font-size:.85rem;font-weight:500;opacity:.75}
+.price ul{list-style:none;margin:18px 0 24px}.price li{padding:8px 0;border-top:1px solid var(--line)}.price.hot li{border-color:rgba(255,255,255,.2)}
+.sample{font-size:.82rem;color:var(--muted);margin-top:18px;font-style:italic}
+.book{background:radial-gradient(620px 380px at 100% 0,rgba(184,58,94,.35),transparent 60%),linear-gradient(150deg,var(--wine),#380d1c);color:#fff;border-radius:34px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.book h2{color:#fff}.book p{color:#f0ccd6}
+.steps{display:grid;gap:14px}.step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:18px 20px;display:flex;gap:16px}
+.step b{width:34px;height:34px;flex:none;border-radius:50%;background:var(--gold);display:grid;place-items:center}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.map{min-height:300px;border-radius:26px;background:linear-gradient(150deg,var(--blush2),var(--blush));border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:34px;color:var(--wine)}
+footer{background:var(--wine);color:#eec9d4;padding:52px 0 34px}footer .cols{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer h4{font-family:'Playfair Display',serif;color:#fff;font-size:1.3rem;margin-bottom:8px}
+.foot-note{border-top:1px solid rgba(255,255,255,.18);margin-top:34px;padding-top:20px;font-size:.86rem;text-align:center}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);background:var(--ink);color:#fff;padding:14px 24px;border-radius:999px;font-weight:600;transition:.35s;z-index:50;box-shadow:0 20px 40px -16px rgba(0,0,0,.5);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:900px){.hero-grid,.book,.visit{grid-template-columns:1fr}.grid,.prices{grid-template-columns:1fr}.links{display:none}.book{padding:38px 26px}section{padding:60px 0}}
+</style></head><body>
+<div class="topbar">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<nav><div class="wrap nav"><a class="logo" href="#"><span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c-4-3.5-8-6.6-8-11a8 8 0 0 1 16 0c0 4.4-4 7.5-8 11Z"/><circle cx="12" cy="10" r="3"/></svg></span><span>The Ladies Looks<small>Salon &amp; Spa · Patna</small></span></a>
+<div class="links"><a href="#services">Services</a><a href="#prices">Sample Prices</a><a href="#book">Book</a><a href="#visit">Visit</a></div>
+<button class="btn small wa" onclick="concept()">Book on WhatsApp</button></div></nav>
+
+<header class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow">Sri Niwas Path · Near Dak Bunglow</span>
+<h1>Look like the <em>best version</em> of you.</h1>
+<p class="lead">Bridal makeup, hair and spa rituals in the heart of Patna — listed among L'Oréal VIP salons, with regular offer price-lists for every season.</p>
+<div class="cta"><button class="btn wa" onclick="concept()">Book on WhatsApp</button><a class="btn ghost" href="#prices">See sample prices</a></div>
+<p class="note">Concept only — the WhatsApp button would connect to the salon's real number on the live site.</p></div>
+<div class="arch"><span class="eyebrow" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)">Signature</span>
+<h3>The Bridal Edit</h3><p>A calm, unhurried chair on your big morning — makeup, hair and draping planned together, not rushed apart.</p>
+<ul><li>Bridal makeup <span>Sample</span></li><li>Hair styling &amp; care <span>Sample</span></li><li>Spa &amp; glow rituals <span>Sample</span></li><li>Seasonal offers <span>Sample</span></li></ul></div>
+</div></header>
+
+<section id="services"><div class="wrap"><span class="kicker">Services</span><h2>Everything under one roof</h2>
+<p class="sub">One address for the full routine — from a weekday haircut to a wedding-week glow plan.</p>
+<div class="grid">
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h3>Bridal Makeup</h3><p>HD and airbrush-style bridal looks, party makeup and pre-bridal packages planned around your dates.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3v10a6 6 0 0 0 12 0V3M6 3h12M9 21h6"/></svg></div><h3>Hair Studio</h3><p>Cuts, colour, smoothening, keratin-style treatments and styling — an L'Oréal VIP salon listing.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c2 4 6 6 6 10a6 6 0 0 1-12 0c0-4 4-6 6-10Z"/></svg></div><h3>Spa &amp; Skin</h3><p>Facials, clean-ups, waxing and relaxing spa rituals to reset before an occasion — or just because.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6C19 16.4 12 21 12 21Z"/></svg></div><h3>Pre-Bridal Plans</h3><p>Multi-week glow plans combining skin, hair and body care, scheduled backwards from the wedding day.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Express Services</h3><p>Brows, upper lip, threading and quick touch-ups for busy days near Dak Bunglow.</p></div>
+<div class="card"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7a3 3 0 1 1 3-3c0 2-3 3-3 3ZM12 7a3 3 0 1 0-3-3c0 2 3 3 3 3Z"/></svg></div><h3>Seasonal Offers</h3><p>Regular offer price-lists through the year — the live site would always show the current one.</p></div>
+</div></div></section>
+
+<section class="alt" id="prices"><div class="wrap"><span class="kicker">Sample Price List</span><h2>Honest prices, up front</h2>
+<p class="sub">Placeholder packages showing how the salon's real offer price-list would appear here.</p>
+<div class="prices">
+<div class="price"><h3>Glow Day</h3><div class="amt">₹1,499 <small>/ sample</small></div><ul><li>Facial + clean-up</li><li>Brows &amp; threading</li><li>Hair spa</li></ul><button class="btn ghost" onclick="concept()">Enquire on WhatsApp</button></div>
+<div class="price hot"><span class="tag">Most Loved · Sample</span><h3>Bridal Signature</h3><div class="amt">₹14,999 <small>/ sample</small></div><ul><li>Bridal makeup + hairstyling</li><li>Saree / lehenga draping</li><li>Pre-bridal sitting included</li></ul><button class="btn wa" onclick="concept()">Check your date</button></div>
+<div class="price"><h3>Hair Refresh</h3><div class="amt">₹999 <small>/ sample</small></div><ul><li>Cut + wash + blow-dry</li><li>Head massage</li><li>Styling finish</li></ul><button class="btn ghost" onclick="concept()">Enquire on WhatsApp</button></div>
+</div><p class="sample">All prices above are sample / placeholder figures for illustration only — not the salon's actual rates.</p></div></section>
+
+<section id="book"><div class="wrap"><div class="book"><div><span class="kicker" style="color:var(--gold)">WhatsApp Booking Concept</span>
+<h2>Your chair, reserved in one message</h2><p>No phone tag, no waiting at the counter. On the live site, one tap opens WhatsApp with your service pre-filled.</p>
+<p style="margin:22px 0"><button class="btn wa" onclick="concept()">Start WhatsApp booking</button></p>
+<p style="font-size:.86rem">Concept placeholder — no real number is connected in this mockup.</p></div>
+<div class="steps"><div class="step"><b>1</b><div><strong>Pick a service</strong><br>Choose from the price list or bridal packages.</div></div>
+<div class="step"><b>2</b><div><strong>Send the message</strong><br>WhatsApp opens with the details already typed.</div></div>
+<div class="step"><b>3</b><div><strong>Get confirmed</strong><br>The salon replies with your slot — done.</div></div></div>
+</div></div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap visit"><div><span class="kicker">Visit Us</span><h2>Sri Niwas Path, near Dak Bunglow</h2>
+<p class="sub">In the middle of Patna, easy to reach before work, after shopping, or on the morning that matters most.</p>
+<p style="margin-top:22px"><button class="btn" onclick="concept()">Get directions (concept)</button></p>
+<p class="sample">Opening hours would be confirmed by the salon on the live site.</p></div>
+<div class="map"><div><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+<h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin:10px 0 4px">The Ladies Looks</h3><p>Sri Niwas Path, near Dak Bunglow,<br>Patna, Bihar</p><p class="sample">Map embed placeholder</p></div></div></div></section>
+
+<footer><div class="wrap"><div class="cols"><div><h4>The Ladies Looks</h4><p>Salon &amp; spa · Sri Niwas Path, near Dak Bunglow, Patna</p></div>
+<div><p>Bridal · Hair · Spa · Seasonal offers</p><p style="margin-top:8px">Website concept by Pushkar Mishra</p></div></div>
+<div class="foot-note">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div></div></footer>
+<div class="toast" id="toast">Concept only — on the live site this opens WhatsApp to the salon.</div>
+<script>let t;function concept(){const e=document.getElementById('toast');e.classList.add('show');clearTimeout(t);t=setTimeout(()=>e.classList.remove('show'),3400)}</script>
+</body></html>
